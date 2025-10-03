@@ -4,28 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fundo Mágico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Yusei+Magic&display=swap"
+        rel="stylesheet">
+
+        <link rel="stylesheet" href="./src/CSS/globals.css">
+        <link rel="stylesheet" href="./src/CSS/style.css">
 </head>
+
 <body>
 
     <header class="header">
         <h1 class="">Fundo Mágico</h1>
-        <p class="subtitle">Transforme suas ideias em backgrounds incríveis com o poder da IA. Descreva o que você imagina e veja a magia acontecer.</p>
+        <p class="subtitle">Transforme suas ideias em backgrounds incríveis com o poder da IA. Descreva o que você
+            imagina e veja a magia acontecer.</p>
 
     </header>
 
     <main class="container">
-        
+
         <section class="card main-card">
-            <h2>Descreva o background que você deseja</h2>
+            <h2 class="card-header">Descreva o background que você deseja</h2>
             <form class="form-group">
-                <textarea id="description" placeholder="Ex: Um gradiente azul suave que vai do azul claro para o azul escuro." rows="5" ></textarea>
+                <textarea id="description"
+                    placeholder="Ex: Um gradiente azul suave que vai do azul claro para o azul escuro."
+                    rows="5"></textarea>
                 <button id="generate-btn" class="btn-magic">
                     <span id="btn-text">Gerar Background Mágico</span>
                 </button>
             </form>
         </section>
 
-        <section id="preview-section" class="card preview-section"></section>
+        <section id="preview-section" class="preview-section"></section>
 
         <section id="code-output" class="code-grid">
             <div class="card code-card">
@@ -43,4 +55,5 @@
 
 
 </body>
+
 </html>
